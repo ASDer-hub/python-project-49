@@ -32,8 +32,11 @@ ruff - не ниже 0.17.6 версии (для разработчиков дл
 
 ## Использование
 
+Чётность
 [![asciicast](https://asciinema.org/a/1276250.svg)](https://asciinema.org/a/1276250)
 
+Калькулятор
+[![asciicast](https://asciinema.org/a/1276253.svg)](https://asciinema.org/a/1276253)
 ---
 
 <details>

@@ -1,7 +1,8 @@
-#функция чётности
+#чётность
 import random
-import prompt
+#import prompt
 from brain_games import cli
+from brain_games.scripts.brain_games import congratulations, number_of_rounds, ask_user_answer
 
 def main():
     name = cli.welcome_user()
@@ -15,18 +16,15 @@ def lose(name, wrong_answer, correct_answer):
     print(f"'{wrong_answer}' is the wrong answer ;(. The correct answer was '{correct_answer}'.\n"
           f"Let's try again, {name}")
 
-def congratulations(name):
-    print(f'Congratulations, {name}!')
-
 def even_number(name):
     starting_string = 'Answer "yes" if the number is even, otherwise answer "no".'
     print(starting_string)
     wins = 0
-    while wins < 3:
+    while wins < number_of_rounds(starting_string):
         number = random.randint(0, 100)
         print(f'Question: {number}')
         right_answer = 'yes' if number % 2 == 0 else 'no'
-        user_answer = prompt.string('Your answer: ')
+        user_answer = ask_user_answer()
         if user_answer not in ('yes', 'no'):
             lose(name, user_answer, right_answer)
             return

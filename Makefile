@@ -1,3 +1,5 @@
+WHEEL = $(wildcard dist/*.whl)
+
 install:
 	uv sync
 
@@ -8,6 +10,12 @@ build:
 	uv build
 
 package-install:
-	uv tool install
+	uv tool install $(WHEEL)
 
-.PHONY: install brain-games
+lint:
+	uv run ruff check src
+
+brain-even:
+	uv run brain-even
+
+.PHONY: install brain-games brain-even

@@ -1,17 +1,25 @@
 [project]
 name = "brain-games"
 version = "0.1.0"
-description = "Add your description here"
+description = "Учебная задача 'Игры Разума'"
 readme = "README.md"
 authors = [
     { name = "ASDer", email = "derzhunin.aleksandr@mail.ru" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "prompt>=0.4.1",
+]
 
 [project.scripts]
 brain-games = "brain_games.scripts.brain_games:main"
+brain-even = "brain_games.scripts.brain_even:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]

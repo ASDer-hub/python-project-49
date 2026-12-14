@@ -27,7 +27,7 @@ def gcd(name):
             print('Correct!')
             wins += 1
         else:
-            print(f'{user_answer} is the wrong answer ;(. The correct answer was {right_answer}.\n'
+            print(f"'{user_answer}' is the wrong answer ;(. The correct answer was '{right_answer}'.\n"
                   f"Let's try again, {name}!")
             return
     congratulations(name)

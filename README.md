@@ -44,6 +44,9 @@ ruff - не ниже 0.17.6 версии (для разработчиков дл
 Прогрессия
 [![asciicast](https://asciinema.org/a/1276435.svg)](https://asciinema.org/a/1276435)
 
+Простые числа
+[![asciicast](https://asciinema.org/a/1276441.svg)](https://asciinema.org/a/1276441)
+
 ---
 
 <details>

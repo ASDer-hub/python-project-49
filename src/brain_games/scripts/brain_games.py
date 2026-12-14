@@ -19,7 +19,7 @@ def ask_user_answer():
 #создана для отработки match / case, возможного изменения числа раундов в зависимости от типа игры
 def number_of_rounds(quest):
     wins = 0
-    match(quest):
+    match quest:
         case 'Answer "yes" if the number is even, otherwise answer "no".':
             wins = 3
         case 'What is the result of the expression?':
@@ -27,6 +27,8 @@ def number_of_rounds(quest):
         case 'Find the greatest common divisor of given numbers.':
             wins = 3
         case 'What number is missing in the progression?':
+            wins = 3
+        case 'Answer "yes" if given number is prime. Otherwise answer "no".':
             wins = 3
     return wins
 

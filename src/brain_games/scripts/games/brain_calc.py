@@ -1,12 +1,19 @@
-#калькулятор
+# калькулятор
 import operator
 import random
+
 from brain_games import cli
-from brain_games.scripts.brain_games import congratulations, number_of_rounds, ask_user_answer
+from brain_games.scripts.brain_games import (
+    ask_user_answer,
+    congratulations,
+    number_of_rounds,
+)
+
 
 def main():
     name = cli.welcome_user()
     calculator(name)
+
 
 def calculator(name):
     starting_string = 'What is the result of the expression?'
@@ -29,7 +36,7 @@ def calculator(name):
             print('Correct!')
             wins += 1
         else:
-            print(f'{user_answer} is the wrong answer ;(. The correct answer was {right_answer}.\n'
+            print(f"'{user_answer}' is the wrong answer ;(. The correct answer was '{right_answer}'.\n"
                   f"Let's try again, {name}!")
             return
     congratulations(name)

@@ -1,16 +1,24 @@
-#НОД
+# НОД
 import random
+
 from brain_games import cli
-from brain_games.scripts.brain_games import congratulations, number_of_rounds, ask_user_answer
+from brain_games.scripts.brain_games import (
+    ask_user_answer,
+    congratulations,
+    number_of_rounds,
+)
+
 
 def main():
     name = cli.welcome_user()
     gcd(name)
 
-def get_right_answer(a,b):
-    for i in range((min(a,b)),0,-1):
-        if a%i==0 and b%i==0:
+
+def get_right_answer(a, b):
+    for i in range((min(a, b)), 0, -1):
+        if a % i == 0 and b % i == 0:
             return i
+
 
 def gcd(name):
     starting_string = 'Find the greatest common divisor of given numbers.'
@@ -27,7 +35,7 @@ def gcd(name):
             print('Correct!')
             wins += 1
         else:
-            print(f'{user_answer} is the wrong answer ;(. The correct answer was {right_answer}.\n'
+            print(f"'{user_answer}' is the wrong answer ;(. The correct answer was '{right_answer}'.\n"
                   f"Let's try again, {name}!")
             return
     congratulations(name)

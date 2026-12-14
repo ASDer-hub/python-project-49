@@ -1,12 +1,19 @@
-#Прогрессия
-import random
+# Прогрессия
 import operator
+import random
+
 from brain_games import cli
-from brain_games.scripts.brain_games import congratulations, number_of_rounds, ask_user_answer
+from brain_games.scripts.brain_games import (
+    ask_user_answer,
+    congratulations,
+    number_of_rounds,
+)
+
 
 def main():
     name = cli.welcome_user()
     progression(name)
+
 
 def progression_generator():
     operator_pool = {
@@ -27,6 +34,7 @@ def progression_generator():
         progression_list.append(next_element)
     return progression_list
 
+
 def progression(name):
     starting_string = 'What number is missing in the progression?'
     print(starting_string)
@@ -42,7 +50,7 @@ def progression(name):
             print('Correct!')
             wins += 1
         else:
-            print(f'{user_answer} is the wrong answer ;(. The correct answer was {right_answer}.\n'
+            print(f"'{user_answer}' is the wrong answer ;(. The correct answer was '{right_answer}'.\n"
                   f"Let's try again, {name}!")
             return
     congratulations(name)

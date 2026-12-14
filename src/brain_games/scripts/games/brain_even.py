@@ -1,12 +1,19 @@
-#чётность
+# чётность
 import random
-#import prompt
+
+# import prompt
 from brain_games import cli
-from brain_games.scripts.brain_games import congratulations, number_of_rounds, ask_user_answer
+from brain_games.scripts.brain_games import (
+    ask_user_answer,
+    congratulations,
+    number_of_rounds,
+)
+
 
 def main():
     name = cli.welcome_user()
     even_number(name)
+
 
 def win():
     print('Correct!')
@@ -15,6 +22,7 @@ def win():
 def lose(name, wrong_answer, correct_answer):
     print(f"'{wrong_answer}' is the wrong answer ;(. The correct answer was '{correct_answer}'.\n"
           f"Let's try again, {name}")
+
 
 def even_number(name):
     starting_string = 'Answer "yes" if the number is even, otherwise answer "no".'

@@ -24,6 +24,8 @@ def number_of_rounds(quest):
             wins = 3
         case 'What is the result of the expression?':
             wins = 3
+        case 'Find the greatest common divisor of given numbers.':
+            wins = 3
     return wins
 
 def main():

@@ -41,6 +41,9 @@ ruff - не ниже 0.17.6 версии (для разработчиков дл
 НОД
 [![asciicast](https://asciinema.org/a/1276428.svg)](https://asciinema.org/a/1276428)
 
+Прогрессия
+[![asciicast](https://asciinema.org/a/1276435.svg)](https://asciinema.org/a/1276435)
+
 ---
 
 <details>

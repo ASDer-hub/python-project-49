@@ -36,13 +36,13 @@ ruff - не ниже 0.17.6 версии (для разработчиков дл
 [![asciicast](https://asciinema.org/a/1276250.svg)](https://asciinema.org/a/1276250)
 
 Калькулятор
-[![asciicast](https://asciinema.org/a/1276253.svg)](https://asciinema.org/a/1276253)
+[![asciicast](https://asciinema.org/a/1276442.svg)](https://asciinema.org/a/1276442)
 
 НОД
-[![asciicast](https://asciinema.org/a/1276428.svg)](https://asciinema.org/a/1276428)
+[![asciicast](https://asciinema.org/a/1276443.svg)](https://asciinema.org/a/1276443)
 
 Прогрессия
-[![asciicast](https://asciinema.org/a/1276435.svg)](https://asciinema.org/a/1276435)
+[![asciicast](https://asciinema.org/a/1276444.svg)](https://asciinema.org/a/1276444)
 
 Простые числа
 [![asciicast](https://asciinema.org/a/1276441.svg)](https://asciinema.org/a/1276441)

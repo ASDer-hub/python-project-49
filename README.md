@@ -32,8 +32,8 @@ ruff - не ниже 0.17.6 версии (для разработчиков дл
 
 ## Использование
 
-Чётность
-[![asciicast](https://asciinema.org/a/1276250.svg)](https://asciinema.org/a/1276250)
+Установка пакетов и проверка на чётность
+[![asciicast](https://asciinema.org/a/1276499.svg)](https://asciinema.org/a/1276499)
 
 Калькулятор
 [![asciicast](https://asciinema.org/a/1276442.svg)](https://asciinema.org/a/1276442)

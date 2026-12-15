@@ -1,18 +1,29 @@
 # Простые числа
 import random
+
 from brain_games import cli
+from brain_games.scripts.brain_games import (
+    ask_user_answer,
+    congratulations,
+    number_of_rounds,
+)
+
 
 def main():
     name = cli.welcome_user()
     prime(name)
 
+
 def prime_check(target_number):
+    if target_number < 2:
+        return False
     status = True
     for i in range(2, target_number):
         if target_number % i == 0:
             status = False
             break
     return status
+
 
 def prime(name):
     starting_string = 'Answer "yes" if given number is prime. Otherwise answer "no".'

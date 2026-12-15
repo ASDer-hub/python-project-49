@@ -20,8 +20,9 @@ def win():
 
 
 def lose(name, wrong_answer, correct_answer):
-    print(f"'{wrong_answer}' is the wrong answer ;(. The correct answer was '{correct_answer}'.\n"
-          f"Let's try again, {name}")
+    print(
+        f"'{wrong_answer}' is the wrong answer ;(. The correct answer was '{correct_answer}'.\n"
+        f"Let's try again, {name}!")
 
 
 def even_number(name):

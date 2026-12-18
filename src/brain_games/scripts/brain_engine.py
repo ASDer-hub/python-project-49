@@ -163,7 +163,7 @@ def prime_check(target_number):
     if target_number < 2:
         return False
     status = True
-    for i in range(2, target_number):
+    for i in range(2, target_number // 2 + 1):
         if target_number % i == 0:
             status = False
             break

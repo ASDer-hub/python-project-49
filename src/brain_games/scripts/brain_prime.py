@@ -1,6 +1,6 @@
 # Простые числа
 from brain_games.brain_engine import play
-from brain_games.games import GAMES
+from brain_games.games.game_store import GAMES
 
 
 def main():

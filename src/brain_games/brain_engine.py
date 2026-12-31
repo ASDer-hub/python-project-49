@@ -28,7 +28,7 @@ def win():
 # Поражение
 def lose(name, wrong_answer, correct_answer):
     print(
-        f"'{wrong_answer}' is the wrong answer ;(."
+        f"'{wrong_answer}' is the wrong answer ;(. "
         f"The correct answer was '{correct_answer}'.\n"
         f"Let's try again, {name}!")
 

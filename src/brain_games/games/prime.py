@@ -8,7 +8,7 @@ DESCRIPTION = 'Answer "yes" if given number is prime. Otherwise answer "no".'
 # Проверка на статус простого числа
 # Оптимизирован prime_check: чётные числа - уже не простые (кроме 2),
 # проверка до кв. корня
-def prime_check(target_number):
+def is_prime(target_number):
     match target_number:
         case n if n < 2:
             return False
@@ -25,7 +25,9 @@ def prime_check(target_number):
 
 # Сама игрушка "Простые числа"
 def prime():
-    number = random.randint(0, 100)
+    MIN = 0
+    MAX = 100
+    number = random.randint(MIN, MAX)
     question = f'Question: {number!s}'
-    right_answer = 'yes' if prime_check(number) else 'no'
+    right_answer = 'yes' if is_prime(number) else 'no'
     return question, right_answer

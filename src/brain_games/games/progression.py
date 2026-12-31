@@ -16,9 +16,13 @@ def progression_generator():
     op_func = operator_pool[op_symbol]
     # Генерация основных элементов прогрессии:
     # длина, начальный элемент, изменитель
-    l_of_progression = random.randint(5, 10)
-    progression_list = [random.randint(1, 100)]
-    element_changer = random.randint(1, 5)
+    MAX_LENGTH = 10  # достаточно верхней границы, меньше 5 неинтересно
+    MAX_CHANGE = 5  # максимальная величина "изменителя" чисел
+    MIN_NUMBER = 1  # минимальный начальный член прогрессии
+    MAX_NUMBER = 100  # максимальный начальный член прогрессии
+    l_of_progression = random.randint(5, MAX_LENGTH)
+    progression_list = [random.randint(MIN_NUMBER, MAX_NUMBER)]
+    element_changer = random.randint(1, MAX_CHANGE)
 
     # Генерируем оставшиеся элементы, за вычетом первого
     for i in range(l_of_progression - 1):
